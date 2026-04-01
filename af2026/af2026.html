@@ -1,0 +1,3263 @@
+<!DOCTYPE html>
+<html lang="ja" prefix="og: http://ogp.me/ns#">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>「Magical Order Rabbit」公式サイト</title>
+<meta name="description" content="霧と石造りの街 魔法使いの聖地とされ 人々は魔法とともに共存していた" />
+<meta name="keywords" content="" />
+<meta name="robots" content="follow,index" />
+<meta http-equiv="Content-Style-Type" content="text/css" />
+<meta http-equiv="Content-Script-Type" content="text/javascript" />
+<meta name="viewport" content="width=device-width">
+<meta name="format-detection" content="telephone=no">
+<meta http-equiv="X-UA-Compatible" content="ie=edge">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Z57PB6MPCM"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-Z57PB6MPCM');
+</script>
+<meta property="og:title" content="「Magical Order Rabbit」公式サイト">
+<meta property="og:site_name" content="「Magical Order Rabbit」公式サイト">
+<meta property="og:description" content="">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://gochiusa.com/af2026/">
+<meta property="og:image" content="https://gochiusa.com/af2026/core_sys/images/others/ogp.jpg">
+<meta name="twitter:card" content="summary_large_image">
+
+<!-- Web App Manifest -->
+<link rel="manifest" href="core_sys/images/sys/manifest.json">
+
+<!-- Favicon -->
+<link rel="icon" href="core_sys/images/others/favicon/favicon.ico">
+
+<!-- Microsoft Tile -->
+<meta name="msapplication-square70x70logo" content="core_sys/images/others/favicon/site-tile-70x70.png">
+<meta name="msapplication-square150x150logo" content="core_sys/images/others/favicon/site-tile-150x150.png">
+<meta name="msapplication-wide310x150logo" content="core_sys/images/others/favicon/site-tile-310x150.png">
+<meta name="msapplication-square310x310logo" content="core_sys/images/others/favicon/site-tile-310x310.png">
+<meta name="msapplication-TileColor" content="#ffffff">
+<!-- ==========================================
+Web Font
+========================================== -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&family=Noto+Serif+JP:wght@200..900&family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+
+<!-- YakuHanJPs（約物半角専用のWebフォント　ライセンス：SIL OFL 1.1） -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/yakuhanjp@4.0.1/dist/css/yakuhanjp.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/yakuhanjp@4.0.1/dist/css/yakuhanmp.css">
+<!-- ==========================================
+Style
+========================================== -->
+<link href="core_sys/images/others/css/sanitize.css" rel="stylesheet">
+<link href="core_sys/images/others/css/magnific-popup-edited.css" rel="stylesheet">
+<!-- CMS挿入 -->
+<link rel="stylesheet" href="core_sys/css/import/top/001/set.css" type="text/css" />
+<link rel="stylesheet" href="core_sys/css/import/top/001/dez_pt.css" type="text/css" />
+<link rel="stylesheet" href="core_sys/css/import/top/001/unit.css" type="text/css" />
+<link rel="stylesheet" href="core_sys/css/fsc/fss.css" type="text/css" />
+<link rel="alternate stylesheet" href="core_sys/css/fsc/fsm.css" type="text/css" title="fsm" />
+<link rel="alternate stylesheet" href="core_sys/css/fsc/fsl.css" type="text/css" title="fsl" />
+<script type="text/javascript" src="core_sys/js/common.js"></script>
+<script type="text/javascript" src="core_sys/js/user.js"></script>
+<!-- CMS挿入 -->
+<link href="core_sys/images/others/css/coreblo_reset.css" rel="stylesheet">
+<link href="core_sys/images/others/css/utility.css" rel="stylesheet">
+
+<!-- ========================================
+Script
+========================================= -->
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js" integrity="sha384-vtXRMe3mGCbOeY7l30aIg8H9p3GdeSe4IFlP6G8JMa7o7lXvnz3GFKzPxzJdPfGK" crossorigin="anonymous"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-easing/1.4.1/jquery.easing.js" integrity="sha384-fwPA0FyfPOiDsglgAC4ZWmBGwpXSZNkq9IG+cM9HL4CkpNQo4xgCDkOIPdWypLMX" crossorigin="anonymous"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/magnific-popup.js/1.1.0/jquery.magnific-popup.min.js" integrity="sha384-fexNtx3nPE3sjIQuGk8G2X8X/aSEBVMC58R839hkgsY/Xjhvkm7m2otGhwrdESWj" crossorigin="anonymous"></script>
+<script src="core_sys/images/others/js/mav.js"></script>
+</head>
+<body id="layout1">
+<div id="shutter" class="shutter"></div>
+<script>
+document.getElementById('shutter').classList.remove('close')
+function shutterOpen(){
+  document.getElementById('shutter').classList.add('open')
+}
+function shutterClose(url){
+  const shutter = document.getElementById('shutter');
+  shutter.classList.remove('open')
+  shutter.classList.add('close')
+  setTimeout(function(){
+    window.location = url;
+  }, 400);
+}
+const shutterMaxWait = 1000;
+setTimeout(function(){
+  shutterOpen()
+}, shutterMaxWait);
+window.onpageshow = function(){
+  shutterOpen()
+}
+$(function() {
+  $('a:not([href^="#"]):not([target]):not([href^="index.html#"])').on('click', function(e){
+    e.preventDefault();
+    url = $(this).attr('href');
+    if (url !== '') {
+      shutterClose(url)
+    }
+    return false;
+  });
+});
+</script>
+<!--
+<div class="loading">
+  <div class="loading__inner">
+    <div class="loading__img"></div>
+  </div>
+</div>
+-->
+
+<!-- ＜wrapper＞01start -->
+<div id="wrapper">
+<div id="wrapper_inner">
+
+<!-- ＜container＞start -->
+<div id="container">
+<div id="container_inner">
+
+<!-- ＜header＞start -->
+<!-- ＜header＞end -->
+
+<!-- ＜ext_area_01＞start -->
+<!-- ＜ext_area_01＞end -->
+
+<!-- ＜contents＞start -->
+<div id="contents">
+<div id="contents_inner">
+
+<!-- ＜contents_main＞start -->
+<div id="contents_main">
+<div id="contents_main_inner">
+
+<!-- ＜main＞start -->
+<div id="main">
+<div id="main_inner">
+<div class="main_sa02">
+<div class="main_sa02_c">
+<script src="https://cdn.jsdelivr.net/npm/vue@3/dist/vue.global.prod.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/vue-cookies@1.8.6/vue-cookies.min.js"></script>
+<script>
+  window.UsaImageHelper = {
+    supportsWebp: false,
+    webpPromise: null,
+    detectWebp() {
+      if (this.webpPromise) {
+        return this.webpPromise;
+      }
+
+      this.webpPromise = new Promise((resolve) => {
+        try {
+          const image = new Image();
+
+          image.onload = () => {
+            this.supportsWebp = image.width > 0 && image.height > 0;
+            resolve(this.supportsWebp);
+          };
+
+          image.onerror = () => {
+            this.supportsWebp = false;
+            resolve(false);
+          };
+
+          image.src = "data:image/webp;base64,UklGRiIAAABXRUJQVlA4IBYAAAAwAQCdASoBAAEADsD+JaQAA3AAAAAA";
+        } catch (error) {
+          this.supportsWebp = false;
+          resolve(false);
+        }
+      });
+
+      return this.webpPromise;
+    },
+    resolveImageSrc(image, supportsWebp = this.supportsWebp) {
+      if (!Array.isArray(image)) {
+        return image;
+      }
+
+      const [imagePath, useWebp] = image;
+
+      if (!useWebp || !supportsWebp) {
+        return imagePath;
+      }
+
+      return imagePath.replace(/\.[^.]+$/, ".webp");
+    },
+  };
+  window.UsaScrollHelper = {
+    observer: null,
+    getObserver() {
+      if (this.observer) {
+        return this.observer;
+      }
+
+      this.observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) {
+            return;
+          }
+
+          entry.target.classList.add("is-active");
+          entry.target.dataset.scrollObserved = "active";
+          this.observer.unobserve(entry.target);
+        });
+      }, {
+        root: null,
+        rootMargin: "0px 0px -10% 0px",
+        threshold: 0,
+      });
+
+      return this.observer;
+    },
+    observeTargets(root = document) {
+      const scope = root instanceof Element ? root : document;
+      const observer = this.getObserver();
+
+      scope.querySelectorAll("[data-scroll]").forEach((element) => {
+        if (element.dataset.scrollObserved === "active") {
+          return;
+        }
+
+        element.dataset.scrollObserved = "pending";
+        observer.observe(element);
+      });
+    },
+  };
+  window.UsaCookieHelper = {
+    parseArrayValue(value) {
+      if (Array.isArray(value)) {
+        return value;
+      }
+
+      if (typeof value !== "string" || value === "") {
+        return [];
+      }
+
+      try {
+        const decodedValue = decodeURIComponent(value);
+        const parsedValue = JSON.parse(decodedValue);
+        return Array.isArray(parsedValue) ? parsedValue : [];
+      } catch (error) {
+        try {
+          const parsedValue = JSON.parse(value);
+          return Array.isArray(parsedValue) ? parsedValue : [];
+        } catch (parseError) {
+          return [];
+        }
+      }
+    },
+    getRawCookie(key) {
+      const cookiePrefix = `${key}=`;
+      const cookieEntry = document.cookie
+        .split(";")
+        .map((cookie) => cookie.trim())
+        .find((cookie) => cookie.startsWith(cookiePrefix));
+
+      if (!cookieEntry) {
+        return null;
+      }
+
+      return cookieEntry.slice(cookiePrefix.length);
+    },
+    getArrayCookie($cookies, key) {
+      const value = $cookies.get(key);
+      const parsedValue = this.parseArrayValue(value);
+
+      if (parsedValue.length > 0) {
+        return parsedValue;
+      }
+
+      return this.parseArrayValue(this.getRawCookie(key));
+    },
+  };
+</script>
+
+<div id="ap2026">
+  <transition 
+    name="fade"
+    mode="out-in"
+    @before-enter="onBeforeEnter"
+    @enter="preloadNextComponent"
+    @after-leave="checkLoadingStatus"
+  >
+    <component
+        :is="currentPage" 
+        v-bind="currentPageProps"
+        @next-page="handleNextPage"
+        @select-date-character="handleDateCharacterSelect"
+        @answer-date="handleDateAnswer"
+        @quiz-guide-shown="handleQuizGuideShown"
+        @add-search-point="handleSearchPoint"
+        @add-search-clear="handleSearchClear"
+      >
+    </component>
+
+  </transition>
+  
+  <!-- ローディングアイコン (必要な場合に表示) -->
+  <transition name="cross-fade">
+    <div v-if="isLoading" class="loading">
+      <p>Loading...</p>
+    </div>
+  </transition>
+</div>
+<script>
+const FirstImgs = {
+  logo: "core_sys/images/main/common/logo.png",
+};
+const FirstPage = {
+  inheritAttrs: false,
+  data() {
+    return {
+      loaded: false,
+      images: FirstImgs,
+    };
+  },
+  computed: {
+    isClear() {
+      return (this.$cookies.get('mode') === 'madebyrabitts')? true: false;
+    },
+  },
+  mounted() {
+    document.body.classList.add('clearPage');
+  },
+  template: `<div class="first">
+    <div class="first__bg"></div>
+    <div class="first__logo">
+      <img :src="images.logo">
+    </div>
+    <div class="first__button">
+      <button @click="$emit('next-page',  'TitlePage')" class="textBtn">
+        START
+      </button>
+      <p>音声が流れますので、一緒にお楽しみください。</p>
+    </div> 
+  </div>`,
+};
+</script><script>
+const TitleImgs = {
+  logo:  ["core_sys/images/main/common/logo.png", false],
+  chara: ["core_sys/images/main/chara/all.png",   true],
+  bg:    ["core_sys/images/main/title/bg.jpg",    true],
+};
+const TitlePage = {
+  inheritAttrs: false,
+  data() {
+    return {
+      loaded: false,
+      images: TitleImgs,
+    };
+  },
+  template: `<div class="titleWrap">
+    <div class="titleWrap__body">
+      <div class="title">
+        <div class="title__chara anim-float">
+          <img :src="imageSrc(images.chara)">
+        </div>
+        <div class="title__logo">
+          <img :src="imageSrc(images.logo)">
+        </div>
+        <div class="title__button">
+          <button @click="$emit('next-page', 'Opening1Page')" class="textBtn">START</button>
+          <button @click="$emit('next-page', 'ExtraPage')" class="textBtn">EXTRA</button>
+        </div>
+      </div>
+    </div>
+    <div class="titleWrap__bg"><img :src="imageSrc(images.bg)"></div>
+  </div>`,
+};
+</script>
+<script>
+const OpeningImgs = {
+  cocoa: ["core_sys/images/main/chara/cocoa.png", true],
+  chino: ["core_sys/images/main/op/chino.jpg",    false],
+  rize:  ["core_sys/images/main/op/rize.jpg",     false],
+  chiya: ["core_sys/images/main/op/chiya.jpg",    false],
+  syaro: ["core_sys/images/main/op/syaro.jpg",    false],
+}
+const Opening1Page = {
+  inheritAttrs: false,
+  data() {
+    return {
+      loaded: false,
+      images: OpeningImgs,
+    };
+  },
+  template: `<div class="opening-1-wrap">
+    <div class="opening-1">
+      <div class="opening-1__head">
+        <div class="op-text">
+          <p class="fade-in" data-scroll>
+            霧と石造りの街<br>
+            魔法使いの聖地とされ<br>
+            人々は魔法とともに共存していた
+          </p>
+        </div>
+      </div>
+      <div class="opening-1__chara">
+        <div class="opCocoa fade-in" data-scroll>
+          <div class="opCocoa__img anim-float">
+            <img :src="imageSrc(images.cocoa)">
+          </div>
+          <div class="opCocoa__dialogue">
+            <div class="dialogue">
+              ひっとく〜♪ 秘匿♪ <br>
+              カッコいい街！<br>
+              ここなら楽しく暮らせそう！
+            </div> 
+          </div>
+          <div class="opCocoa__name">
+            ココア
+          </div>
+        </div>
+      </div>
+      <div class="opening-1__footer">
+        <div class="op-text">
+          <p class="fade-in" data-scroll>
+            故郷を離れこの街にやってきた<br>
+            魔法使い志望の少女ココアは<br>
+            魔法学校に入学し日々を過ごしていた
+          </p>
+          <p class="fade-in" data-scroll>
+            目標は姉のような<br>
+            立派なお姉ちゃん魔法使いになること<br>
+            たくさんの妹を従え陣営を作ること
+          </p>
+          <p class="fade-in" data-scroll>
+            そして、来る上級魔法使いへの昇格試験…
+          </p>
+          <p class="fade-in" data-scroll>
+            不健全な理由と半端ない努力…<br>
+            彼女の実力はどこまで通用するのか
+          </p>
+        </div>
+        <p class="u-ta-c fade-in" data-scroll>
+          <button @click="$emit('next-page', 'Opening2Page')" class="textBtn">NEXT</button>
+        </p>
+      </div>
+    </div>
+  </div>`,
+};
+
+const Opening2Page = {
+  inheritAttrs: false,
+  data() {
+    return {
+      loaded: false,
+      images: OpeningImgs,
+    };
+  },
+  template: `<div class="opening-2-wrap">
+    <div class="opening-2">
+      <div class="opening-2__head">
+        <div class="op-text" data-scroll>
+          <p class="fade-in" data-scroll>今年も志願者が集まった</p>
+          <p class="fade-in" data-scroll>
+            ここに魔法の箱がある<br>
+            これが試験だ
+          </p>
+          <p class="fade-in" data-scroll>
+            1人では開けることは出来ない<br>
+            他の志願者と協力し、箱を開けるのだ。
+          </p>
+          <p class="fade-in" data-scroll>
+            ただし開けることができるのは、<br>
+            絆を深めた同士だ
+          </p>
+          <p class="u-fs-150per fade-in" data-scroll>
+            試験は四日後<br>
+            その間に協力者と組み、親睦を深めよ
+          </p>
+        </div>
+      </div>
+      <div class="opening-2__body">
+        <div class="slide-in" data-scroll>
+          <img :src="imageSrc(images.chino)">
+        </div>
+        <div class="slide-in" data-scroll>
+          <img :src="imageSrc(images.rize)">
+        </div>
+        <div class="slide-in" data-scroll>
+          <img :src="imageSrc(images.chiya)">
+        </div>
+        <div class="slide-in" data-scroll>
+          <img :src="imageSrc(images.syaro)">
+        </div>
+      </div>
+      <div class="opening-2__next">
+        <div class="op-start fade-in" data-scroll>
+          <div class="op-start__chara">
+            <img :src="imageSrc(images.cocoa)" class="anim-float">
+          </div>
+          <div class="op-start__dialogue">
+            <div class="dialogue">
+              だれと試験を受けよっかな<br>
+              迷っちゃうよ〜
+            </div>
+          </div>
+          <div class="op-start__next">
+            <button @click="$emit('next-page', 'DatePage')" class="textBtn">START</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>`,
+};
+
+</script>
+<script>
+const DatePage = {
+  inheritAttrs: false,
+  props: ["dateCharacters", "dateTurn", "dateTurnLimit", "usedDateQuestionIds", "dateQuestionPools", "dateAnswerHistory", "clearedCharacterIds", "isTestDay"],
+  emits: ["next-page", "select-date-character"],
+  computed: {
+    effectiveClearedCharacterIds() {
+      const localClearIds = Array.isArray(this.clearedCharacterIds) ? [...this.clearedCharacterIds] : [];
+      const cookieClearIds = window.UsaCookieHelper.getArrayCookie(this.$cookies, "search_clears");
+
+      return [...new Set([...cookieClearIds, ...localClearIds])];
+    },
+    availableCharacters() {
+      const clearIds = this.effectiveClearedCharacterIds;
+
+      return this.dateCharacters
+        .filter((character) => !this.isTestDay || character.id !== "cocoa")
+        .map((character) => {
+        const remainingCount = this.getRemainingCount(character.id);
+        const totalPoint = this.getTotalPoint(character.id);
+        const isCleared = clearIds.includes(character.id);
+
+        return {
+          ...character,
+          remainingCount,
+          totalPoint,
+          isDisabled: this.isTestDay ? false : (remainingCount === 0),
+        };
+      });
+    },
+    remainingTurns() {
+      return this.dateTurnLimit - this.dateTurn;
+    },
+    currentTurnLabel() {
+      return Math.min(this.dateTurn + 1, this.dateTurnLimit);
+    },
+    pageClass() {
+      return this.isTestDay ? "dateSelect -test" : "dateSelect";
+    },
+    dateInfoClass() {
+      return this.isTestDay ? "dateInfo -h" : "dateInfo";
+    },
+    footerText() {
+      if (this.isTestDay) {
+        return "";
+      }
+
+      return "クリア条件：♡4以上<br>シークレット条件：<br>１．チノ、リゼ、千夜、シャロEND回収<br>２．ココアを選択済み<br>３．試験当日までに全キャラ♡3以上";
+    },
+    currentDateLabel() {
+      return this.isTestDay ? "試験　当日" : `■Day ${this.currentTurnLabel}`;
+    },
+    isAllRouteUnlocked() {
+      const clearTargetCharacterIds = ["cocoa", "chino", "rize", "chiya", "syaro"];
+      const pointTargetCharacterIds = ["chino", "rize", "chiya", "syaro"];
+      const clearIds = this.effectiveClearedCharacterIds;
+
+      if (!clearTargetCharacterIds.length) {
+        return false;
+      }
+
+      const allCharactersCleared = clearTargetCharacterIds.every((characterId) => clearIds.includes(characterId));
+      const allCharactersHaveBonus = pointTargetCharacterIds.every((characterId) => this.getTotalPoint(characterId) >= 3);
+
+      return allCharactersCleared && allCharactersHaveBonus;
+    },
+    secretButtonLabel() {
+      return this.isAllRouteUnlocked ? "ALL" : "???";
+    },
+  },
+  methods: {
+    getRemainingCount(characterId) {
+      const questionIds = (this.dateQuestionPools?.[characterId] || []).map((question) => question.id);
+
+      return questionIds.filter((questionId) => !this.usedDateQuestionIds.includes(questionId)).length;
+    },
+    formatCharacterId(characterId) {
+      if (!characterId) {
+        return "";
+      }
+
+      return characterId.charAt(0).toUpperCase() + characterId.slice(1);
+    },
+    getTotalPoint(characterId) {
+      return (this.dateAnswerHistory || [])
+        .filter((answer) => answer.characterId === characterId)
+        .reduce((total, answer) => total + (answer.point || 0), 0);
+    },
+    renderHearts(totalPoint) {
+      return "♥".repeat(Math.max(totalPoint || 0, 0));
+    },
+  },
+  template: `<div :class="pageClass">
+    <div class="dateSelect__body">
+      <button
+        v-for="character in availableCharacters"
+        :key="character.id"
+        class="dateCard"
+        :class="{ 'is-disabled': character.isDisabled }"
+        :disabled="character.isDisabled"
+        @click="$emit('select-date-character', character.id)"
+      >
+        <span class="dateCard__image">
+          <img :src="imageSrc(character.date)" :alt="character.name">
+        </span>
+        <span class="dateCard__info">
+          <span class="dateCard__name">{{ formatCharacterId(character.id) }}</span>
+          <span class="dateCard__count">{{ renderHearts(character.totalPoint) }}</span>
+        </span>
+      </button>
+      <button
+        v-if="isTestDay"
+        class="dateCard -secret"
+        :class="{ 'is-disabled': !isAllRouteUnlocked }"
+        :disabled="!isAllRouteUnlocked"
+        @click="$emit('select-date-character', 'all')"
+      >
+        {{ secretButtonLabel }}
+      </button>
+    </div>
+    <div class="dateSelect__bottom">
+      <div class="op-text" v-if="footerText"><p v-html="footerText"></p></div>
+      <div :class="dateInfoClass">
+        <div class="dateInfo__title">■Who are you going with?</div>
+        <div class="dateInfo__date">{{ currentDateLabel }}</div>
+      </div>
+    </div>
+  </div>`,
+};
+</script>
+<script>
+const QuizBgs = {
+  chino: [
+    ["core_sys/images/main/quiz/chino_bg1.jpg", true],
+    ["core_sys/images/main/quiz/chino_bg2.jpg", true],
+    ["core_sys/images/main/quiz/chino_bg3.jpg", true],
+  ],
+  rize: [
+    ["core_sys/images/main/quiz/rize_bg1.jpg", true],
+    ["core_sys/images/main/quiz/rize_bg2.jpg", true],
+    ["core_sys/images/main/quiz/rize_bg3.jpg", true],
+  ],
+  chiya: [
+    ["core_sys/images/main/quiz/chiya_bg1.jpg", true],
+    ["core_sys/images/main/quiz/chiya_bg2.jpg", true],
+    ["core_sys/images/main/quiz/chiya_bg3.jpg", true],
+  ],
+  syaro: [
+    ["core_sys/images/main/quiz/syaro_bg1.jpg", true],
+    ["core_sys/images/main/quiz/syaro_bg2.jpg", true],
+    ["core_sys/images/main/quiz/syaro_bg3.jpg", true],
+  ],
+};
+
+const QuizPage = {
+  inheritAttrs: false,
+  props: ["activeDateQuestion", "selectedCharacter", "dateTurn", "dateTurnLimit", "dateCharacters", "hasShownQuizGuide", "dateAnswerHistory"],
+  emits: ['answer-date', 'next-page', 'quiz-guide-shown'],
+  data() {
+    return {
+      selectedChoiceIndex: null,
+      dialogueMessage: "",
+      reactMessage: "",
+      resultMessage: false,
+      showRuleGuide: false,
+      images: QuizBgs,
+    };
+  },
+  computed: {
+    cocoaCharacter() {
+      return (this.dateCharacters || []).find((character) => character.id === "cocoa") || null;
+    },
+    currentHeartCount() {
+      if (!this.selectedCharacter?.id) {
+        return 0;
+      }
+
+      return (this.dateAnswerHistory || [])
+        .filter((answer) => answer.characterId === this.selectedCharacter.id)
+        .reduce((total, answer) => total + (answer.point || 0), 0);
+    },
+    currentHeartLabel() {
+      return "♥".repeat(Math.max(this.currentHeartCount || 0, 0));
+    },
+  },
+  methods: {
+    getChoiceLabel(choice) {
+      return typeof choice === "object" ? choice.answer : choice;
+    },
+    getChoiceDialogue(choice) {
+      if (typeof choice !== "object") {
+        return "";
+      }
+
+      return choice.reaction || "";
+    },
+    getChoicePoint(choice) {
+      return typeof choice === "object" ? (choice.point || 0) : 0;
+    },
+    getReactLabel(point) {
+      switch (point) {
+        case 3:
+          return "やったね！ 喜んでくれたみたい！";
+        case 1:
+          return "まぁ こんなもんだね";
+        case 0:
+        default:
+          return "うーん<br>イマイチだったかな";
+      }
+    },
+    getResultLabel(point, characterName = "") {
+      switch (point) {
+        case 3:
+          return `Huge Success<br>${characterName} + ♥♥♥`;
+        case 1:
+          return `Success<br>${characterName} + ♥`;
+        case 0:
+        default:
+          return `FAILURE<br>${characterName} -`;
+      }
+    },
+    initializeRuleGuide() {
+      this.showRuleGuide = !this.hasShownQuizGuide;
+
+      if (this.showRuleGuide) {
+        this.$emit('quiz-guide-shown');
+      }
+    },
+    dismissRuleGuide() {
+      this.showRuleGuide = false;
+    },
+    handleChoiceClick(index) {
+      if (this.showRuleGuide || this.selectedChoiceIndex !== null) {
+        return;
+      }
+
+      const choice = this.activeDateQuestion?.choices?.[index];
+      const point = this.getChoicePoint(choice);
+
+      this.selectedChoiceIndex = index;
+      this.dialogueMessage = this.getChoiceDialogue(choice);
+      this.reactMessage = this.getReactLabel(point);
+      this.resultMessage = this.getResultLabel(point, this.selectedCharacter?.name || "");
+    },
+    handleAdvance() {
+      if (this.selectedChoiceIndex === null) {
+        return;
+      }
+
+      this.$emit('answer-date', this.selectedChoiceIndex);
+    },
+    resetAnswerState() {
+      this.selectedChoiceIndex = null;
+      this.dialogueMessage = "";
+      this.reactMessage = "";
+      this.resultMessage = false;
+    },
+  },
+  watch: {
+    activeDateQuestion() {
+      this.resetAnswerState();
+    },
+  },
+  mounted() {
+    this.initializeRuleGuide();
+  },
+  beforeUnmount() {
+    this.resetAnswerState();
+  },
+  template: `
+    <div v-if="activeDateQuestion && selectedCharacter"
+      class="dateQuiz"
+      :key="activeDateQuestion.id"
+    >
+      <div class="dateQuiz__head">
+        <p class="dateQuiz__place">{{ activeDateQuestion.place }}</p>
+        <p class="dateQuiz__name">
+          {{ selectedCharacter.name }}
+          <span class="-heart">{{ currentHeartLabel }}</span>
+        </p>
+      </div>
+      <div class="dateQuiz__que">
+        <div class="dateQuiz__chara anim-float">
+          <img :src="imageSrc(selectedCharacter.image)" :alt="selectedCharacter.name">
+        </div>
+        <div class="dateQuiz__dialogue">
+          <transition
+            name="fade"
+            mode="out-in"
+          >
+            <div class="dialogue" 
+              :key="dialogueMessage || activeDateQuestion.question"
+              v-html="dialogueMessage || activeDateQuestion.question"></div>
+          </transition>
+        </div>
+      </div>
+      <div class="dateQuiz__ans">
+        <div class="dateQuiz__cocoa">
+          <img v-if="cocoaCharacter" :src="imageSrc(cocoaCharacter.image)" :alt="cocoaCharacter.name">
+        </div>
+        <div class="dateQuiz__choice">
+          <button
+            v-if="!reactMessage"
+            v-for="(choice, index) in activeDateQuestion.choices"
+            :key="index"
+            @click.stop="handleChoiceClick(index)"
+            v-html="getChoiceLabel(choice)"
+            class="dialogue"
+            :disabled="selectedChoiceIndex !== null"
+          ></button>
+          <div class="dateQuiz__reaction"
+            v-if="reactMessage"
+          >
+            <div
+              class="dialogue"
+              v-html="reactMessage"></div>
+          </div>
+        </div>
+      </div>
+      <div class="dateQuiz__result"
+        v-if="resultMessage"
+        @click="handleAdvance"
+      >
+        <p v-html="resultMessage"></p>
+      </div>
+      <div
+        v-if="showRuleGuide"
+        class="dateQuiz__guide"
+        @click="dismissRuleGuide"
+      >
+        <div
+          class="dateQuizGuide"
+        >
+          <p>相手の喜びそうな選択肢を選んで、<br>親交を深めてください。</p>
+          <p>選んだ選択肢によって<br>♡の増え方が変わります</p>
+          <p>
+            大成功：♡+3<br>
+            成功：♡+1<br>
+            失敗：♡なし<br>
+          </p>
+        </div>
+      </div>
+      <div class="dateQuiz__bg">
+        <img :src="imageSrc(images[selectedCharacter.id][Number(activeDateQuestion?.id?.split('_')[1]) - 1])">
+      </div>
+    </div>
+  `
+};
+</script>
+<script>
+const TestImgs = {
+  bg1: ["core_sys/images/main/test/bg1.jpg", true],
+  bg2: ["core_sys/images/main/test/bg2.jpg", true],
+  bg3: ["core_sys/images/main/test/bgall1.jpg", true],
+  bg4: ["core_sys/images/main/test/bgall2.jpg", true],
+  chino: ["core_sys/images/main/test/chino.png", true],
+  rize: ["core_sys/images/main/test/rize.png", true],
+  chiya: ["core_sys/images/main/test/chiya.png", true],
+  syaro: ["core_sys/images/main/test/syaro.png", true],
+  cup: ["core_sys/images/main/test/cup.jpg", true],
+};
+
+const TestTextAfter = {
+  chino: [
+    { que: "こうなることは何となく<br>わかってました" },
+    { que: "これからもよろしく<br>お願いしますね<br>お…おね…" },
+    { ans: "おね〜？？？" },
+    { que: "おね…" },
+    { ans: "おね〜ちゃ〜？？？" },
+    { que: "何でもないです" },
+    { ans: "えぇー！！" },
+    {
+      clear: true,
+      system: "GAME CLEAR<br>タイトル画面のEXTRAに<br>特典が追加されました！",
+    },
+  ],
+  rize: [
+    { ans: "やったー！合格だよ！<br>リゼちゃん！" },
+    { que: "ははっ！<br>はしゃぎ過ぎだ！" },
+    { que: "えっと…<br>こんな私に最後まで<br>ついてきてくれてありがとな" },
+    { ans: "何言ってるの！" },
+    { ans: "私たちの最強へのロードは<br>まだまだ<br>始まったばかりだよ！" },
+    { que: "ふふ　そうだな<br>ココアになら安心して<br>背中は任せられる" },
+    { que: "よーし私について来い！<br>改めてよろしくな！" },
+    {
+      clear: true,
+      system: "GAME CLEAR<br>タイトル画面のEXTRAに<br>特典が追加されました！",
+    },
+  ],
+  chiya: [
+    {
+      que: "やったー！<br>（ぴょんぴょん）",
+      ans: "やったー！<br>（ぴょんぴょん）",
+    },
+    { que: "ココアちゃんと<br>会った時からシンパシーを<br>感じてたの" },
+    { que: "2人でなら<br>天下も取れるって！" },
+    { ans: "当然！ 私達は<br>まるで<br>和菓子とお茶みたいだしね" },
+    { ans: "二つ合わさると美味しさ<br>倍増ってこと！" },
+    { que: "ふふっ素敵！<br>明日からも楽しみね！" },
+    { ans: "えへへ<br>よろしく頼むぜ！<br>相棒" },
+    {
+      clear: true,
+      system: "GAME CLEAR<br>タイトル画面のEXTRAに<br>特典が追加されました！",
+    },
+  ],
+  syaro: [
+    { que: "ま　まぁ私と一緒にいれば<br>当然の結果よね" },
+    { que: "なによその顔…" },
+    { ans: "えーっとね 一緒に踊って<br>喜びたいなーって" },
+    { que: "恥ずかしいわ！<br>えへへ〜 あえ〜？" },
+    { ans: "あ… さっき飲んだ<br>ハーブティーの<br>カフェインで…" },
+    { ans: "テンション<br>上がっちゃった！？" },
+    { que: "しょうがないわねー♪<br>今日だけよー♪" },
+    { ans: "ひゃっはー！" },
+    {
+      clear: true,
+      system: "GAME CLEAR<br>タイトル画面のEXTRAに<br>特典が追加されました！",
+    },
+  ],
+};
+
+const TestTextBefore = {
+  chino: [
+    { que: "いよいよ試験です…<br>緊張してきました" },
+    { ans: "お姉ちゃんを<br>信じなさーい！" },
+  ],
+  rize: [
+    { que: "自信を持って！ <br>私達なら大丈夫だ …たぶん！" },
+    { ans: "サー！ どこまでも<br>ついて行きます！" },
+  ],
+  chiya: [
+    { que: "ふふふふふふふふふ<br>武者震いが<br>止まらないわ！" },
+    { ans: "緊張しすぎて、<br>一人地震みたいに<br>なってるよ！" },
+  ],
+  syaro: [
+    { que: "は… ハーブティー飲んで<br>リラックスしなきゃ…" },
+    { ans: "落ち着いて！<br>それで5杯目だよ！" },
+  ],
+};
+
+const TestAllTextBefore = [
+  { 
+    chara: false,
+    system: "その日 試験会場はざわついた"
+  },
+  {
+    chara: "all",
+    ans: "どいてくんな！<br>私たちは5人で<br>試験を受けるよ！"
+  },
+];
+
+const TestAllTextAfter = [
+  {
+    bg: "bg3",
+    ans: "やったー！<br>みんなで合格だよー！"
+  },
+  {
+    bg: "bg3",
+    chara: "syaro",
+    que: "全員で受けるとか<br>言い出したときは驚いたわ<br>どんだけ強欲なのよ",
+  },
+  {
+    bg: "bg3",
+    chara: "chiya",
+    que: "でも、ココアちゃんなら<br>言うと思ってたわ<br>私たちを繋いでくれたんだもの",
+  },
+  {
+    bg: "bg3",
+    chara: "rize",
+    que: "人と人を繋ぐ…<br>なんだかこれも魔法<br>みたいだな",
+  },
+  {
+    bg: "bg3",
+    chara: "chino",
+    que: "あの　みなさんで祝杯を<br>あげませんか<br>コーヒーですけど…",
+  },
+  {
+    bg: "bg3",
+    chara: "all",
+    ans: "いいね！<br>みんなで焙煎魔法で<br>乾杯しよう！",
+  },
+  {
+    bg: "bg3",
+    ans: "えへへ<br>これからもよろしくね！",
+  },
+  {
+    chara: false,
+    cocoa: false,
+    bg: "bg4",
+    system: "ココアたちの絆に感銘し、<br>学園長から賞賛の品が贈られました",
+  },
+  {
+    cocoa: false,
+    bg: "bg4",
+    chara: false,
+    icon: "cup",
+  },
+  {
+    cocoa: false,
+    bg: "bg4",
+    clear: 'special',
+    chara: false,
+    icon: "cup",
+    system: "GAME CLEAR<br>タイトル画面のEXTRAに<br>特典が追加されました！",
+  },
+  {
+    cocoa: false,
+    bg: "bg4",
+    chara: false,
+    icon: "cup",
+    button: "TITLE",
+  },
+];
+
+const CheckImg = {
+  box: ["core_sys/images/main/test/box.png", true],
+  boxopen: ["core_sys/images/main/test/box_open.png", true],
+  chino: ["core_sys/images/main/test/chino.png", true],
+  rize: ["core_sys/images/main/test/rize.png", true],
+  chiya: ["core_sys/images/main/test/chiya.png", true],
+  syaro: ["core_sys/images/main/test/syaro.png", true],
+  all: ["core_sys/images/main/test/all.png", true],
+  testall: ["core_sys/images/main/chara/testall.png", true],
+};
+
+const CheckText = {
+  correct: [
+    [
+      {
+        nare: "ココアと'CHARANAME'は、<br>箱にそっと触れた",
+      },
+      {
+        box: true,
+        nare: false,
+      },
+      {
+        box: true,
+        nare: "箱は開き、<br>中から光とともに旋律が流れ出した,",
+      },
+    ],
+  ],
+  wrong: [
+    [
+      {
+        nare: "箱は反応しなかった… 絆は十分深められ なかったようだ",
+      },
+      {
+        system: "GAME OVER",
+      },
+    ],
+  ],
+};
+
+const CheckAllText = {
+  correct: [
+    [
+      {
+        nare: "ココアたちは<br>全員で箱に触れた",
+      },
+      {
+        box: true,
+        nare: false,
+      },
+      {
+        box: true,
+        nare: "箱は開き、<br>中から光とともに旋律が流れ出した,",
+      },
+    ],
+  ],
+  wrong: [
+    [
+      {
+        nare: "箱は反応しなかった… 絆は十分深められ なかったようだ",
+      },
+      {
+        system: "GAME OVER",
+      },
+    ],
+  ],
+};
+
+function createTestDialoguePage({ getScenes, getBg, nextPage, pageKey }) {
+  return {
+    inheritAttrs: false,
+    props: ["selectedCharacter", "dateCharacters", "dateAnswerHistory", "testSceneIndex"],
+    emits: ["next-page", "add-search-clear"],
+    data() {
+      return {
+        currentSlideIndex: 0,
+      };
+    },
+    computed: {
+      cocoaCharacter() {
+        return (this.dateCharacters || []).find((character) => character.id === "cocoa") || null;
+      },
+      currentScene() {
+        return getScenes.call(this) || [];
+      },
+      currentSlide() {
+        return this.currentScene[this.currentSlideIndex] || null;
+      },
+      dialogueMessage() {
+        return this.currentSlide?.que || "";
+      },
+      answerMessage() {
+        return this.currentSlide?.ans || "";
+      },
+      systemMessage() {
+        return this.currentSlide?.system || "";
+      },
+      quizButton() {
+        return this.currentSlide?.button || "";
+      },
+      showAnswerArea() {
+        return this.currentSlide?.cocoa !== false;
+      },
+      currentCharacterId() {
+        if (Object.prototype.hasOwnProperty.call(this.currentSlide || {}, "chara")) {
+          return this.currentSlide?.chara;
+        }
+
+        return this.selectedCharacter?.id || "";
+      },
+      showCharacterImage() {
+        return Boolean(this.currentCharacterImage);
+      },
+      showIconImage() {
+        return Boolean(this.currentIconImage);
+      },
+      currentCharacterImage() {
+        const slideCharacterId = this.currentCharacterId;
+
+        if (slideCharacterId === false) {
+          return "";
+        }
+
+        if (slideCharacterId === "all") {
+          return this.imageSrc(CheckImg.testall);
+        }
+
+        const slideCharacter = (this.dateCharacters || []).find((character) => character.id === slideCharacterId);
+
+        return this.imageSrc(slideCharacter?.image || this.selectedCharacter?.image);
+      },
+      currentIconImage() {
+        const slideIcon = this.currentSlide?.icon ? TestImgs[this.currentSlide.icon] : null;
+
+        return slideIcon ? this.imageSrc(slideIcon) : "";
+      },
+      currentCharacterName() {
+        if (this.currentCharacterId === false) {
+          return "";
+        }
+
+        if (this.currentCharacterId === "all") {
+          return "ALL";
+        }
+
+        const slideCharacter = (this.dateCharacters || []).find((character) => character.id === this.currentCharacterId);
+
+        return slideCharacter?.name || this.selectedCharacter?.name || "";
+      },
+      currentIconName() {
+        return this.currentSlide?.icon || "";
+      },
+      currentBg() {
+        const slideBg = this.currentSlide?.bg ? TestImgs[this.currentSlide.bg] : null;
+
+        return this.imageSrc(slideBg || getBg.call(this));
+      },
+      currentPageKey() {
+        const characterId = this.selectedCharacter?.id || "unknown";
+        return `${pageKey}_${characterId}`;
+      },
+    },
+    methods: {
+      applySelectedCharacterClear(clearCharacter = this.selectedCharacter?.id) {
+
+        if (!clearCharacter) {
+          return;
+        }
+
+        const clearCharacters = window.UsaCookieHelper.getArrayCookie(this.$cookies, "search_clears");
+
+        if (!clearCharacters.includes(clearCharacter)) {
+          this.$cookies.set("search_clears", [...clearCharacters, clearCharacter], "30d");
+        }
+
+        this.$emit("add-search-clear", clearCharacter);
+      },
+      applyCurrentClear() {
+        if (!this.currentSlide?.clear) {
+          return;
+        }
+
+        const clearTarget = typeof this.currentSlide.clear === "string"
+          ? this.currentSlide.clear
+          : this.selectedCharacter?.id;
+
+        this.applySelectedCharacterClear(clearTarget);
+      },
+      handleAdvance() {
+        this.applyCurrentClear();
+
+        if (!this.currentSlide) {
+          this.$emit("next-page", "TitlePage");
+          return;
+        }
+
+        if (this.currentSlideIndex + 1 < this.currentScene.length) {
+          this.currentSlideIndex += 1;
+          return;
+        }
+
+        this.$emit("next-page", nextPage);
+      },
+      resetSlides() {
+        this.currentSlideIndex = 0;
+      },
+    },
+    watch: {
+      selectedCharacter() {
+        this.resetSlides();
+      },
+    },
+    template: `
+      <div
+        v-if="selectedCharacter"
+        class="dateQuiz -test"
+        :key="currentPageKey"
+        @click="handleAdvance"
+        :data-chara="selectedCharacter.id"
+      >
+        <div
+          v-if="showIconImage"
+          class="dateQuiz__icon"
+        >
+          <transition
+            name="fade"
+            mode="out-in"
+          >
+            <img
+              :key="currentIconImage"
+              :src="currentIconImage"
+              :alt="currentIconName"
+            >
+          </transition>
+        </div>
+        <div class="dateQuiz__que">
+          <div
+            v-if="showCharacterImage"
+            class="dateQuiz__chara anim-float"
+          >
+            <transition
+              name="fade"
+              mode="out-in"
+            >
+              <img
+                :key="currentCharacterImage"
+                :src="currentCharacterImage"
+                :alt="currentCharacterName"
+              >
+            </transition>
+          </div>
+          <div class="dateQuiz__dialogue">
+            <transition
+              name="fade"
+              mode="out-in"
+            >
+              <div
+                class="dialogue"
+                :key="dialogueMessage"
+                v-if="dialogueMessage"
+                v-html="dialogueMessage"
+              ></div>
+            </transition>
+          </div>
+        </div>
+        <div
+          v-if="showAnswerArea"
+          class="dateQuiz__ans"
+        >
+          <div class="dateQuiz__cocoa">
+            <img 
+              v-if="cocoaCharacter"
+              :src="imageSrc(cocoaCharacter.image)"
+              :alt="cocoaCharacter.name"
+            >
+          </div>
+          <div class="dateQuiz__choice">
+            <transition
+              name="fade"
+              mode="out-in"
+            >
+              <div
+                :key="answerMessage"
+                v-if="answerMessage"
+                class="dialogue"
+                v-html="answerMessage"
+              ></div>
+            </transition>
+          </div>
+        </div>
+        <div
+          class="dateQuiz__result"
+          v-if="systemMessage"
+        >
+          <p v-html="systemMessage"></p>
+        </div>
+        <div
+          class="dateQuiz__button"
+          v-if="quizButton"
+        >
+          <p v-html="quizButton" class="textBtn"></p>
+        </div>
+        <div class="dateQuiz__bg">
+          <transition
+            name="fade"
+            mode="out-in"
+          >
+            <img
+              :key="currentBg"
+              :src="currentBg"
+            >
+          </transition>
+        </div>
+      </div>
+    `,
+  };
+}
+
+const TestQuizPage = createTestDialoguePage({
+  getScenes() {
+    if (!this.selectedCharacter?.id) {
+      return [];
+    }
+
+    return TestTextBefore[this.selectedCharacter.id] || [];
+  },
+  getBg() {
+    return TestImgs.bg1;
+  },
+  nextPage: "ChechQuizPage",
+  pageKey: "test_quiz_before",
+});
+
+const TestQuizAfterPage = createTestDialoguePage({
+  getScenes() {
+    if (!this.selectedCharacter?.id) {
+      return [];
+    }
+
+    return TestTextAfter[this.selectedCharacter.id] || [];
+  },
+  getBg() {
+    return TestImgs.bg2;
+  },
+  nextPage: "TitlePage",
+  pageKey: "test_quiz_after",
+});
+
+const TestQuizAllPage = createTestDialoguePage({
+  getScenes() {
+    return TestAllTextBefore;
+  },
+  getBg() {
+    return TestImgs.bg1;
+  },
+  nextPage: "ChechQuizAllPage",
+  pageKey: "test_quiz_all_before",
+});
+
+const TestQuizAllAfterPage = createTestDialoguePage({
+  getScenes() {
+    return TestAllTextAfter;
+  },
+  getBg() {
+    return TestImgs.bg2;
+  },
+  nextPage: "TitlePage",
+  pageKey: "test_quiz_all_after",
+});
+
+const ChechQuizPage = {
+  inheritAttrs: false,
+  props: ["selectedCharacter", "dateAnswerHistory"],
+  emits: ["next-page", "add-search-clear"],
+  data() {
+    return {
+      currentSlideIndex: 0,
+      hasSwitchedResultBgm: false,
+    };
+  },
+  computed: {
+    totalPoint() {
+      if (!this.selectedCharacter?.id) {
+        return 0;
+      }
+
+      return (this.dateAnswerHistory || [])
+        .filter((answer) => answer.characterId === this.selectedCharacter.id)
+        .reduce((total, answer) => total + (answer.point || 0), 0);
+    },
+    isCorrect() {
+      return this.totalPoint >= 4;
+    },
+    checkSlides() {
+      return (this.isCorrect ? CheckText.correct : CheckText.wrong)?.[0] || [];
+    },
+    currentSlide() {
+      return this.checkSlides[this.currentSlideIndex] || null;
+    },
+    currentMessage() {
+      const rawMessage = this.currentSlide?.nare || this.currentSlide?.system || "";
+
+      return rawMessage.replace(/'CHARANAME'/g, this.selectedCharacter?.name || "");
+    },
+    currentBoxImage() {
+      if (this.isCorrect && this.currentSlide?.box) {
+        return this.imageSrc(CheckImg.boxopen);
+      }
+
+      return this.imageSrc(CheckImg.box);
+    },
+    currentCharacterImage() {
+      const checkImage = this.selectedCharacter?.id ? CheckImg[this.selectedCharacter.id] : null;
+
+      return this.imageSrc(checkImage || this.selectedCharacter?.image);
+    },
+    currentBg() {
+      return this.imageSrc(TestImgs.bg1);
+    },
+  },
+  methods: {
+    syncResultBgm() {
+      if (this.hasSwitchedResultBgm || !this.isCorrect || !this.currentSlide?.box) {
+        return;
+      }
+
+      const app = this.$root;
+
+      if (!app?.resolveBgmUrl || !app?.playBgm) {
+        return;
+      }
+
+      const resultBgm = app.resolveBgmUrl("TestQuizAfterPage");
+
+      if (resultBgm && app.currentBgm !== resultBgm) {
+        app.playBgm(resultBgm);
+      }
+
+      this.hasSwitchedResultBgm = true;
+    },
+    handleAdvance() {
+      if (!this.currentSlide) {
+        this.$emit("next-page", "TitlePage");
+        return;
+      }
+
+      if (this.currentSlideIndex + 1 < this.checkSlides.length) {
+        this.currentSlideIndex += 1;
+        return;
+      }
+
+      if (this.isCorrect) {
+        this.$emit("next-page", "TestQuizAfterPage");
+        return;
+      }
+
+      this.$emit("next-page", "TitlePage");
+    },
+    resetSlides() {
+      this.currentSlideIndex = 0;
+      this.hasSwitchedResultBgm = false;
+    },
+  },
+  watch: {
+    selectedCharacter() {
+      this.resetSlides();
+    },
+    currentSlide: {
+      handler() {
+        this.syncResultBgm();
+      },
+      immediate: true,
+    },
+  },
+  template: `
+    <div
+      v-if="selectedCharacter"
+      class="checkQuiz"
+      :data-rank="isCorrect ? 'correct' : 'wrong'"
+      :key="selectedCharacter.id"
+      @click="handleAdvance"
+    >
+      <div class="checkQuiz__box">
+        <div class="checkQuizBox">
+          <transition
+            name="fade"
+            mode="out-in"
+          >
+            <div
+              :key="currentBoxImage"
+              class="checkQuizBox__box"
+            >
+              <img :src="currentBoxImage" alt="">
+            </div>
+          </transition>
+          <transition
+            name="fade"
+            mode="out-in"
+          >
+            <div
+              :key="currentBoxImage"
+              class="checkQuizBox__chara"
+            >
+              <img
+                :src="currentCharacterImage"
+                :alt="selectedCharacter.name"
+              >
+            </div>
+          </transition>
+        </div>
+      </div>
+      <div class="checkQuiz__nare">
+        <transition
+          name="fade"
+          mode="out-in"
+        >
+          <div
+            class="naretion"
+            v-if="currentMessage"
+            :key="currentMessage"
+            v-html="currentMessage"
+          ></div>
+        </transition>
+      </div>
+      <div class="checkQuiz__bg">
+        <img :src="currentBg">
+      </div>
+    </div>
+  `,
+};
+
+const ChechQuizAllPage = {
+  inheritAttrs: false,
+  props: ["selectedCharacter", "dateAnswerHistory", "dateCharacters"],
+  emits: ["next-page", "add-search-clear"],
+  data() {
+    return {
+      currentSlideIndex: 0,
+    };
+  },
+  computed: {
+    currentSlide() {
+      return CheckAllText.correct?.[0]?.[this.currentSlideIndex] || null;
+    },
+    currentMessage() {
+      return this.currentSlide?.nare || this.currentSlide?.system || "";
+    },
+    currentBoxImage() {
+      if (this.currentSlide?.box) {
+        return this.imageSrc(CheckImg.boxopen);
+      }
+
+      return this.imageSrc(CheckImg.box);
+    },
+    currentCharacterImage() {
+      return this.imageSrc(CheckImg.all);
+    },
+    currentBg() {
+      return this.imageSrc(TestImgs.bg1);
+    },
+  },
+  methods: {
+    handleAdvance() {
+      const checkSlides = CheckAllText.correct?.[0] || [];
+
+      if (!this.currentSlide) {
+        this.$emit("next-page", "TitlePage");
+        return;
+      }
+
+      if (this.currentSlideIndex + 1 < checkSlides.length) {
+        this.currentSlideIndex += 1;
+        return;
+      }
+
+      this.$emit("next-page", "TestQuizAllAfterPage");
+    },
+    resetSlides() {
+      this.currentSlideIndex = 0;
+    },
+  },
+  watch: {
+    selectedCharacter() {
+      this.resetSlides();
+    },
+  },
+  template: `
+    <div
+      v-if="selectedCharacter"
+      class="checkQuiz"
+      data-rank="correct"
+      :key="selectedCharacter.id"
+      @click="handleAdvance"
+    >
+      <div class="checkQuiz__box">
+        <div class="checkQuizBox">
+          <transition
+            name="fade"
+            mode="out-in"
+          >
+            <div
+              :key="currentBoxImage"
+              class="checkQuizBox__box"
+            >
+              <img :src="currentBoxImage" alt="">
+            </div>
+          </transition>
+          <transition
+            name="fade"
+            mode="out-in"
+          >
+            <div
+              :key="currentBoxImage"
+              class="checkQuizBox__chara"
+            >
+              <img
+                :src="currentCharacterImage"
+                :alt="selectedCharacter?.name || 'ALL'"
+              >
+            </div>
+          </transition>
+        </div>
+      </div>
+      <div class="checkQuiz__nare">
+        <transition
+          name="fade"
+          mode="out-in"
+        >
+          <div
+            class="naretion"
+            v-if="currentMessage"
+            :key="currentMessage"
+            v-html="currentMessage"
+          ></div>
+        </transition>
+      </div>
+      <div class="checkQuiz__bg">
+        <img :src="currentBg">
+      </div>
+    </div>
+  `,
+};
+</script>
+<script>
+const SearchImgs = {
+  wall:     ["core_sys/images/main/search/wall.jpg", true],
+  rize:     ["core_sys/images/main/search/rize.jpg", true],
+  tsukaima: ["core_sys/images/main/search/tsukaima.jpg", true],
+  saki:     ["core_sys/images/main/search/saki.jpg", true],
+  mother:   ["core_sys/images/main/search/mother.png", true],
+  bg1: ["core_sys/images/main/search/bg01.jpg", true],
+  bg2: ["core_sys/images/main/search/bg02.jpg", true],
+  bg3: ["core_sys/images/main/search/bg03.jpg", true],
+  bg4: ["core_sys/images/main/search/bg04.jpg", true],
+  bg5: ["core_sys/images/main/search/bg05.jpg", true],
+  bg6: ["core_sys/images/main/search/bg06.jpg", true],
+}
+const SearchChart = {
+  01: [
+    {
+      icon: ['wall'],
+      chara: 'cocoa',
+      text: 'あれ？',
+    },
+    {
+      chara: 'cocoa',
+      text: 'ここに何か彫られている…<br>卒業生のイニシャルかな？',
+    },
+    {
+      chara: 'cocoa',
+      text: 'どう思う？<br>リゼちゃん',
+    },
+    {
+      icon: ['rize'],
+      chara: 'rize',
+      text: '！？<br>私のステルス魔法が<br>見抜かれた…',
+    },
+    {
+      chara: 'cocoa',
+      text: '壁に隠れてた<br>だけだよね',
+    },
+    {
+      chara: 'rize',
+      text: 'まぁいい…',
+    },
+    {
+      chara: 'rize',
+      text: 'それより暇か？<br>ちょっと商店街まで<br>付き合ってくれ',
+    },
+  ],
+  02: [
+    {
+      icon: ['rize'],
+      chara: 'cocoa',
+      text: 'で？　何買うの？',
+    },
+    {
+      chara: 'rize',
+      text: 'どれが一番強い杖だと思う？',
+    },
+    {
+      chara: 'rize',
+      text: '私は学園最強の魔法使いに<br>なりたいんだ<br>母さんのように',
+    },
+    {
+      chara: 'cocoa',
+      text: 'リゼちゃんのお母さん<br>ここの魔法使いだったんだ<br>私のお母さんもそうだよ',
+    },
+    {
+      chara: 'rize',
+      text: 'そ　そうなのか',
+    },
+    {
+      chara: 'cocoa',
+      text: 'えへへ<br>おそろいだねー',
+    },
+    {
+      chara: 'rize',
+      text: '………<br>と　とにかく一緒に<br>強い杖を探して…',
+    },
+    {
+      icon: ['rize', 'tsukaima'],
+      chara: 'tsukaima',
+      text: 'お嬢<br>奥様からメッセージが<br>届いてますぜ',
+    },
+    {
+      chara: 'rize',
+      text: '母さんから？',
+    },
+    {
+      chara: 'tsukaima',
+      text: '『リゼ<br>力の強さばかりを求めてるな』',
+    },
+    {
+      chara: 'tsukaima',
+      text: '『魔法は力だ<br>だが力だけでは誰も守れない<br>それを学ぶために、<br>お前はこの学園に入るのだ』',
+    },
+    {
+      chara: 'rize',
+      text: '母さん…',
+    },
+    {
+      icon: ['rize'],
+      chara: 'cocoa',
+      text: '見透かされちゃったね',
+    },
+    {
+      chara: 'rize',
+      text: '…私はまだまだな<br>反省の意味も込めて箒をつかわず<br>走って帰る',
+    },
+    {
+      chara: 'rize',
+      text: 'それと…',
+    },
+    {
+      chara: 'rize',
+      text: '私が怒られてたこと<br>他のみんなには<br>内緒な？',
+    },
+    {
+      chara: 'cocoa',
+      text: 'もちろんだよー！',
+    },
+    {
+      chara: 'system',
+      text: 'リゼ　＋　♥♥♥',
+      point: ['rize', 3],
+    },
+  ],
+  03: [
+    {
+      icon: false,
+      chara: 'cocoa',
+      text: 'あれー<br>ここどこー？',
+    },
+    {
+      icon: ['saki'],
+      chara: 'saki',
+      text: 'チョコちゃん？',
+    },
+    {
+      chara: 'cocoa',
+      text: '？？？',
+    },
+    {
+      chara: 'saki',
+      text: 'あら…ごめんなさい<br>私の昔の学友に<br>似てたので…',
+    },
+    {
+      chara: 'cocoa',
+      text: 'あ…<br>ちょこは私の母親です',
+    },
+    {
+      chara: 'saki',
+      text: 'あら！<br>なんたる偶然！',
+    },
+    {
+      chara: 'saki',
+      text: '大図書館に興味<br>あるんですか？',
+    },
+    {
+      chara: 'cocoa',
+      text: 'いえ迷ってただけです',
+    },
+    {
+      chara: 'cocoa',
+      text: 'でも見せてもらえるなら<br>見たいです！',
+    },
+    {
+      chara: 'saki',
+      text: 'ふふふ<br>素直ですね',
+    },
+    {
+      chara: 'saki',
+      text: '本来入館できるのは教員と<br>上級魔法使いのみですが…<br>特別に許可しましょう',
+    },
+  ],
+  04: [
+    {
+      chara: 'cocoa',
+      text: ' わぁー<br>情報過多で頭が<br>パンクしそう！',
+    },
+    {
+      chara: 'saki',
+      text: '好きな本を手に取って<br>いいですよ',
+    },
+    {
+      chara: 'cocoa',
+      text: 'これは…？',
+    },
+    {
+      chara: 'saki',
+      text: 'あら<br>それは卒業アルバムですね<br>開いてみてください',
+    },
+    {
+      icon: ['mother'],
+      chara: 'cocoa',
+      text: 'わ　本から光が',
+    },
+    {
+      icon: ['mother', 'saki'],
+      chara: 'saki',
+      text: '当学園の卒業生達です',
+      name: ['チョコ', 'チドリ', 'アリセ', 'ルリ'],
+    },
+    {
+      chara: 'cocoa',
+      text: 'お母さんだ！<br>他の先輩たちも誰かに<br>似てるような…？',
+    },
+    {
+      chara: 'saki',
+      text: '私のかつての学友達です<br>試験の時は、<br>みんなで受けたんですよ',
+    },
+    {
+      chara: 'cocoa',
+      text: 'そんなこと<br>できるんですか！？',
+    },
+    {
+      chara: 'saki',
+      text: 'ええ… 実は人数制限は<br>ありませんので',
+    },
+    {
+      chara: 'saki',
+      text: '5人で合格…<br>ココアさんなら同じこと<br>できるかもしれませんね',
+    },
+  ],
+  05: [
+    {
+      icon: ['saki'],
+      chara: 'cocoa',
+      text: '今日はありがとうございました！',
+    },
+    {
+      chara: 'saki',
+      text: 'いいえ<br>今度は上級魔法使いとして<br>遊びに来てくださいね',
+    },
+    {
+      chara: 'cocoa',
+      text: 'えっと…<br>あなたのお名前は…？',
+    },
+    {
+      chara: 'saki',
+      text: 'ふふふ…',
+    },
+    {
+      icon: false,
+      chara: 'cocoa',
+      text: '…？<br>これ…<br>学園のパンフレット？',
+    },
+    {
+      chara: 'cocoa',
+      text: 'あれ<br>いなくなっちゃった',
+    },
+  ],
+  06: [
+    {
+      chara: 'cocoa',
+      text: 'うーん… 改めてパンフレット 見たけど…',
+    },
+    {
+      chara: 'cocoa',
+      text: 'やっぱり先生の紹介にも あの人は載ってない',
+    },
+    {
+      chara: 'cocoa',
+      text: 'それとここの学園長… 未だ顔すら知らないんだよね',
+    },
+    {
+      chara: 'cocoa',
+      text: '… … …',
+    },
+    {
+      chara: 'cocoa',
+      text: 'まさか…？',
+    },
+    {
+      chara: 'system',
+      text: '探索パートをクリア<br>エクストラに特典が追加されました',
+      clear: 'cocoa'
+    },
+  ]
+}
+const SearchPage = {
+  inheritAttrs: false,
+  props: ["dateCharacters", "dateAnswerHistory"],
+  emits: ["next-page", "add-search-point", "add-search-clear"],
+  data() {
+    return {
+      images: SearchImgs,
+      currentChartIndex: 0,
+      currentEntryIndex: 0,
+      currentIcons: [],
+      isIconVisible: true,
+      iconFadeTimeoutId: null,
+      appliedPointKeys: [],
+      appliedClearKeys: [],
+    };
+  },
+  computed: {
+    chartKeys() {
+      return Object.keys(SearchChart).sort((a, b) => Number(a) - Number(b));
+    },
+    currentChartKey() {
+      return this.chartKeys[this.currentChartIndex] || null;
+    },
+    currentEntries() {
+      return this.currentChartKey ? (SearchChart[this.currentChartKey] || []) : [];
+    },
+    currentEntry() {
+      return this.currentEntries[this.currentEntryIndex] || null;
+    },
+    serchBg() {
+      if (!this.currentChartKey) {
+        return "";
+      }
+
+      return this.imageSrc(this.images[`bg${this.currentChartKey}`]);
+    },
+    cocoaCharacter() {
+      return (this.dateCharacters || []).find((character) => character.id === "cocoa") || null;
+    },
+    isCocoaLine() {
+      return this.currentEntry?.chara === "cocoa";
+    },
+    isSystemLine() {
+      return this.currentEntry?.chara === "system";
+    },
+    systemMessage() {
+      return this.isSystemLine ? (this.currentEntry?.text || "") : "";
+    },
+  },
+  methods: {
+    syncCurrentIcons() {
+      if (this.iconFadeTimeoutId) {
+        clearTimeout(this.iconFadeTimeoutId);
+        this.iconFadeTimeoutId = null;
+      }
+
+      if (this.currentEntry?.icon === false) {
+        this.isIconVisible = false;
+        this.iconFadeTimeoutId = window.setTimeout(() => {
+          this.currentIcons = [];
+          this.iconFadeTimeoutId = null;
+        }, 300);
+        return;
+      }
+
+      if (Array.isArray(this.currentEntry?.icon) && this.currentEntry.icon.length) {
+        this.currentIcons = [...this.currentEntry.icon];
+        this.isIconVisible = true;
+      }
+    },
+    advanceSearch() {
+      if (this.currentEntryIndex + 1 < this.currentEntries.length) {
+        this.currentEntryIndex += 1;
+        return;
+      }
+
+      if (this.currentChartIndex + 1 < this.chartKeys.length) {
+        this.currentChartIndex += 1;
+        this.currentEntryIndex = 0;
+        return;
+      }
+
+      this.$emit("next-page", "DatePage", {
+        preserveDateSession: true,
+        incrementDateTurn: true,
+      });
+    },
+    getSearchIconSrc(iconKey) {
+      return this.imageSrc(this.images[iconKey]);
+    },
+    applyCurrentPoint() {
+      if (!Array.isArray(this.currentEntry?.point) || this.currentEntry.point.length < 2) {
+        return;
+      }
+
+      const pointKey = `${this.currentChartKey}:${this.currentEntryIndex}`;
+      if (this.appliedPointKeys.includes(pointKey)) {
+        return;
+      }
+
+      const [characterId, point] = this.currentEntry.point;
+      this.appliedPointKeys = [...this.appliedPointKeys, pointKey];
+      this.$emit("add-search-point", characterId, point);
+    },
+    applyCurrentClear() {
+      if (!this.currentEntry?.clear) {
+        return;
+      }
+
+      const clearCharacter = this.currentEntry.clear;
+      if (this.appliedClearKeys.includes(clearCharacter)) {
+        return;
+      }
+
+      const clearCharacters = window.UsaCookieHelper.getArrayCookie(this.$cookies, "search_clears");
+
+      if (!clearCharacters.includes(clearCharacter)) {
+        this.$cookies.set("search_clears", [...clearCharacters, clearCharacter], "30d");
+      }
+
+      this.appliedClearKeys = [...this.appliedClearKeys, clearCharacter];
+      this.$emit("add-search-clear", clearCharacter);
+    },
+  },
+  watch: {
+    currentEntry: {
+      handler() {
+        this.syncCurrentIcons();
+        this.applyCurrentPoint();
+        this.applyCurrentClear();
+      },
+      immediate: true,
+    },
+  },
+  beforeUnmount() {
+    if (this.iconFadeTimeoutId) {
+      clearTimeout(this.iconFadeTimeoutId);
+      this.iconFadeTimeoutId = null;
+    }
+  },
+  template: `<div class="search-wrap" @click="advanceSearch">
+    <div class="search-wrap__body">
+      <div class="search">
+        <div class="search__chara">
+          <div class="search-chara"
+            :data-icons="currentIcons"
+          >
+            <div
+              v-for="iconKey in currentIcons"
+              :key="iconKey"
+              class="search-chara__item"
+              :data-icon="iconKey"
+              :class="{ 'is-hidden': !isIconVisible }"
+
+            >
+              <img :src="getSearchIconSrc(iconKey)" :alt="iconKey">
+              <div
+                v-if="currentEntry && currentEntry.chara === iconKey"
+                class="dialogue"
+                v-html="currentEntry.text"
+              ></div>
+            </div>
+          </div>
+        </div>
+        <div class="search__cocoa">
+          <div class="search-cocoa">
+            <div v-if="cocoaCharacter" class="search-cocoa__image">
+              <img :src="imageSrc(cocoaCharacter.image)" :alt="cocoaCharacter.name">
+            </div>
+            <div v-if="cocoaCharacter" class="search-cocoa__dialogue">
+              <div
+                v-if="currentEntry && isCocoaLine"
+                class="dialogue"
+                v-html="currentEntry.text"
+              ></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="search-wrap__bg">
+      <transition
+        name="fade"
+        mode="out-in"
+      >
+        <img :key="currentChartKey" :src="serchBg">
+      </transition>
+    </div>
+    <div
+      class="search-wrap__system"
+      v-if="systemMessage"
+    >
+      <p v-html="systemMessage"></p>
+    </div>
+  </div>`,
+};
+
+</script>
+<script>
+const ExtraPage = {
+  inheritAttrs: false,
+  props: ["dateCharacters", "clearedCharacterIds"],
+  computed: {
+    effectiveClearedCharacterIds() {
+      const localClearIds = Array.isArray(this.clearedCharacterIds) ? [...this.clearedCharacterIds] : [];
+      const cookieClearIds = window.UsaCookieHelper.getArrayCookie(this.$cookies, "search_clears");
+
+      return [...new Set([...cookieClearIds, ...localClearIds])];
+    },
+    availableCharacters() {
+      const clearIds = this.effectiveClearedCharacterIds;
+      const extraCharacters = (this.dateCharacters || []).filter((character) => clearIds.includes(character.id));
+
+      if (!clearIds.includes("special")) {
+        return extraCharacters;
+      }
+
+      return [
+        ...extraCharacters,
+        {
+          id: "special",
+          name: "Special",
+          date: ["core_sys/images/main/date/black.png", false],
+        },
+      ];
+    },
+    pageClass() {
+      return "dateSelect -extra";
+    },
+    currentBg() {
+      return this.imageSrc(TestImgs.bg4);
+    },
+  },
+  methods: {
+    formatCharacterId(characterId) {
+      if (!characterId) {
+        return "";
+      }
+
+      return characterId.charAt(0).toUpperCase() + characterId.slice(1);
+    },
+    getCharacterLabel(character) {
+      if (character?.id === "special") {
+        return "Special";
+      }
+
+      return this.formatCharacterId(character?.id);
+    },
+    handleSelectCharacter(characterId) {
+      const targetCharacterId = characterId === "special" ? "special" : characterId;
+
+      this.$emit("select-date-character", targetCharacterId);
+    },
+  },
+  template: `<div :class="pageClass">
+    <div class="dateSelect__place">
+      EXTRA
+    </div>
+    <div class="dateSelect__body">
+      <button
+        v-for="character in availableCharacters"
+        :key="character.id"
+        class="dateCard"
+        @click="handleSelectCharacter(character.id)"
+      >
+        <span class="dateCard__image">
+          <img :src="imageSrc(character.date)" :alt="character.name">
+        </span>
+        <span class="dateCard__info">
+          <span class="dateCard__name">{{ getCharacterLabel(character) }}</span>
+        </span>
+      </button>
+    </div>
+    <div class="dateSelect__bottom">
+      <p class="u-ta-c fade-in" data-scroll>
+        <button @click="$emit('next-page', 'TitlePage')" class="textBtn">BACK</button>
+      </p>
+    </div>
+    <div class="dateSelect__bg">
+      <img :src="currentBg">
+    </div>
+  </div>`,
+};
+</script>
+<script>
+const digiconList = {
+  cocoa: {
+    wp: ["core_sys/images/main/wallpaper/cocoa.jpg", true],
+  },
+  chino: {
+    wp: ["core_sys/images/main/wallpaper/chino.jpg", true],
+    music: [
+      "▼CHARACTER SONG",
+      "core_sys/images/main/audio/chino.mp3",
+      "全天候型いらっしゃいませ",
+    ],
+  },
+  rize: {
+    wp: ["core_sys/images/main/wallpaper/rize.jpg", true],
+    music: [
+      "▼CHARACTER SONG",
+      "core_sys/images/main/audio/rize.mp3",
+      "Rabbit Hole",
+    ],
+  },
+  chiya: {
+    wp: ["core_sys/images/main/wallpaper/chiya.jpg", true],
+    music: [
+      "▼CHARACTER SONG",
+      "core_sys/images/main/audio/chiya.mp3",
+      "のんピースマイペース",
+    ],
+  },
+  syaro: {
+    wp: ["core_sys/images/main/wallpaper/syaro.jpg", true],
+    music: [
+      "▼CHARACTER SONG",
+      "core_sys/images/main/audio/syaro.mp3",
+      "ポップコーンはぷにんぐ！",
+    ],
+  },
+  all: {
+    wp: ["core_sys/images/main/wallpaper/all.jpg", true],
+    wpsp: ["core_sys/images/main/wallpaper/all_sp.jpg", true],
+    music: [
+      "▼SPECIAL SONG",
+      "core_sys/images/main/audio/m3.mp3",
+      "",
+    ],
+  },
+};
+
+const digiconPage = {
+  inheritAttrs: false,
+  props: ["selectedCharacter"],
+  data() {
+    return {
+      musicAudio: null,
+      isMusicPlaying: false,
+      shouldResumeBgm: false,
+    };
+  },
+  computed: {
+    currentBg() {
+      return this.imageSrc(TestImgs.bg4);
+    },
+    currentCharacter() {
+      return this.selectedCharacter || null;
+    },
+    currentDigicon() {
+      const characterId = this.currentCharacter?.id;
+
+      if (!characterId) {
+        return null;
+      }
+
+      return digiconList[characterId] || null;
+    },
+    characterLabel() {
+      if (this.currentCharacter?.id === "all") {
+        return "Special";
+      }
+
+      return this.currentCharacter?.name || "";
+    },
+    musicLabel() {
+      return this.currentDigicon?.music?.[0] || "";
+    },
+    musicPath() {
+      return this.currentDigicon?.music?.[1] || "";
+    },
+    musicTitle() {
+      return this.currentDigicon?.music?.[2] || "";
+    },
+    wallpaperDownloadName() {
+      const characterId = this.currentCharacter?.id || "special";
+      return `gochiusa_april_2026_${characterId}.jpg`;
+    },
+    wallpaperSpDownloadName() {
+      const characterId = this.currentCharacter?.id || "special";
+      return `gochiusa_april_2026_${characterId}_sp.jpg`;
+    },
+  },
+  watch: {
+    musicPath() {
+      this.stopMusic();
+    },
+  },
+  beforeUnmount() {
+    this.stopMusic();
+  },
+  methods: {
+    toggleMusic() {
+      if (!this.musicPath) {
+        return;
+      }
+
+      if (this.musicAudio && this.isMusicPlaying) {
+        this.stopMusic();
+        return;
+      }
+
+      this.stopMusic(false);
+      this.pauseAppBgm();
+      this.musicAudio = new Audio(this.musicPath);
+      this.musicAudio.addEventListener("ended", this.handleMusicEnded);
+      this.musicAudio.play()
+        .then(() => {
+          this.isMusicPlaying = true;
+        })
+        .catch(() => {
+          this.stopMusic();
+        });
+    },
+    stopMusic(shouldResumeBgm = true) {
+      if (!this.musicAudio) {
+        this.isMusicPlaying = false;
+        if (shouldResumeBgm) {
+          this.resumeAppBgm();
+        }
+        return;
+      }
+
+      this.musicAudio.pause();
+      this.musicAudio.currentTime = 0;
+      this.musicAudio.removeEventListener("ended", this.handleMusicEnded);
+      this.musicAudio = null;
+      this.isMusicPlaying = false;
+      if (shouldResumeBgm) {
+        this.resumeAppBgm();
+      }
+    },
+    handleMusicEnded() {
+      this.stopMusic();
+    },
+    pauseAppBgm() {
+      const app = this.$root;
+
+      if (!app?.audioInstance) {
+        this.shouldResumeBgm = false;
+        return;
+      }
+
+      this.shouldResumeBgm = !app.audioInstance.paused;
+
+      if (this.shouldResumeBgm) {
+        app.audioInstance.pause();
+      }
+    },
+    resumeAppBgm() {
+      const app = this.$root;
+
+      if (!this.shouldResumeBgm || !app?.audioInstance) {
+        this.shouldResumeBgm = false;
+        return;
+      }
+
+      app.audioInstance.play().catch(() => {});
+      this.shouldResumeBgm = false;
+    },
+  },
+  template: `<div v-if="currentCharacter && currentDigicon" class="dateSelect -extra">
+    <div class="dateSelect__place">
+      EXTRA
+    </div>
+    <div
+      class="digicon"
+      :class="(currentDigicon.wpsp)? '-hasSP': ''"
+      :class="(musicPath)? '': '-nomusic'"
+    >
+      <div class="digicon__card">
+        <div class="dateCard">
+          <span
+            v-if="currentCharacter.id !== 'all'"
+            class="dateCard__image"
+          >
+            <img :src="imageSrc(currentCharacter.date)" :alt="currentCharacter.name">
+          </span>
+          <span class="dateCard__info">
+            <span class="dateCard__name">{{ characterLabel }}</span>
+          </span>
+        </div>
+      </div>
+      <div class="digicon__body">
+        <template v-if="musicPath">
+          <div class="digiMusic-label">{{ musicLabel }}</div>
+          <div class="digiMusic">
+            <button type="button" class="digiMusic__play" @click="toggleMusic">
+              <img src="core_sys/images/main/audio/play.png">
+            </button>
+            {{ musicTitle }}
+          </div>
+        </template>
+        <div class="digiWp-label">▼WALLPAPER</div>
+        <div class="digiWp">
+          <a :href="imageSrc(currentDigicon.wp)" target="_blank" :download="wallpaperDownloadName">
+            <img :src="imageSrc(currentDigicon.wp)" :alt="characterLabel + ' wallpaper'">
+          </a>
+        </div>
+        <div v-if="currentDigicon.wpsp" class="digiWp-sp">
+          <a :href="imageSrc(currentDigicon.wpsp)" target="_blank" :download="wallpaperSpDownloadName">
+            <img :src="imageSrc(currentDigicon.wpsp)" :alt="characterLabel + ' wallpaper sp'">
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="dateSelect__bottom">
+      <p class="u-ta-c fade-in" data-scroll>
+        <button @click="$emit('next-page', 'ExtraPage')" class="textBtn">BACK</button>
+      </p>
+    </div>
+    <div class="dateSelect__bg">
+      <img :src="currentBg">
+    </div>
+  </div>`,
+};
+</script>
+<script>
+
+
+
+  const app = Vue.createApp({
+    data() {
+      return {
+        currentPage: "FirstPage",
+        resultIndex: 0,
+        currentBgm: null,
+        audioInstance: null,
+        isLoading: false,
+        dateTurn: 0,
+        dateTurnLimit: 4,
+        selectedCharacterId: null,
+        activeDateQuestion: null,
+        usedDateQuestionIds: [],
+        dateAnswerHistory: [],
+        hasShownQuizGuide: false,
+        clearedCharacterIds: [],
+        testSceneIndex: 0,
+        dateCharacters: [
+          {
+            id: "chino",
+            name: "チノ",
+            image: ["core_sys/images/main/chara/chino.png", true],
+            date: ["core_sys/images/main/date/chino.png", false],
+          },
+          {
+            id: "rize",
+            name: "リゼ",
+            image: ["core_sys/images/main/chara/rize.png", true],
+            date: ["core_sys/images/main/date/rize.png", false],
+          },
+          {
+            id: "chiya",
+            name: "千夜",
+            image: ["core_sys/images/main/chara/chiya.png", true],
+            date: ["core_sys/images/main/date/chiya.png", false],
+          },
+          {
+            id: "syaro",
+            name: "シャロ",
+            image: ["core_sys/images/main/chara/syaro.png", true],
+            date: ["core_sys/images/main/date/syaro.png", false],
+          },
+          {
+            id: "cocoa",
+            name: "ココア",
+            image: ["core_sys/images/main/chara/cocoa.png", true],
+            date: ["core_sys/images/main/date/cocoa.png", false],
+          },
+        ],
+        dateQuestionPools: {
+          cocoa: [
+            {
+              id: "cocoa",
+            }
+          ],
+          chino: [
+            {
+              id: "chino_1",
+              place: "賢者の丘",
+              question: "焙煎魔法で<br>カプチーノ<br>作ってみました",
+              choices: [
+                {
+                  answer: "A:魔法でラテアートを描こう",
+                  point: 3,
+                  reaction: "わ<br>可愛いです！",
+                },
+                {
+                  answer: "B:魔法で3Dラテアートに挑戦！",
+                  point: 0,
+                  reaction: "まるで化け物…！",
+                },
+                {
+                  answer: "C:うーん 美味しい！",
+                  point: 1,
+                  reaction: "ちょっと自信が<br>ついた気がします<br>ちょっとだけ",
+                },
+              ],
+            },
+            {
+              id: "chino_2",
+              place: "クイーンストリート",
+              question: "召喚した魔法動物が<br>いつも逃げ出すんです",
+              choices: [
+                {
+                  answer: "A:代わりに私をもふもふしていいよ",
+                  point: 1,
+                  reaction: "暑苦しいです",
+                },
+                {
+                  answer: "B:少しづつ仲良くなっていこう",
+                  point: 3,
+                  reaction: "地道な努力は大事ですね",
+                },
+                {
+                  answer: "C:好かれる魔法も覚えよう",
+                  point: 0,
+                  reaction: "洗脳みたいじゃないですか",
+                },
+              ],
+            },
+            {
+              id: "chino_3",
+              place: "職人通り",
+              question: "焙煎魔法は魔力から<br>コーヒーを生み出す業…<br>でも私はまだまだ未熟です",
+              choices: [
+                {
+                  answer: "A:向上心があって可愛いよ！",
+                  point: 3,
+                  reaction: "せめてカッコいいと<br>言ってほしいです",
+                },
+                {
+                  answer: "B:十分美味しいと思うけど",
+                  point: 0,
+                  reaction: "まだまだなんです！",
+                },
+                {
+                  answer: "C:何杯でも練習に付き合うよ！",
+                  point: 1,
+                  reaction: "眠れなくなりますよ",
+                },
+              ],
+            },
+          ],
+          rize: [
+            {
+              id: "rize_1",
+              place: "魔法商店街",
+              question: "新作のマジカルクレープ…<br>な なんだ<br>別に気になってないぞ！",
+              choices: [
+                {
+                  answer: "A:見聞を広めるのは大事だよ！",
+                  point: 3,
+                  reaction: "だ だよな！<br>これは魔法使いにとって大事なことだ！うん！",
+                },
+                {
+                  answer: "B:うん 私もそこまで",
+                  point: 0,
+                  reaction: "だよな…<br>クレープ…",
+                },
+                {
+                  answer: "C:無理しないで買いに行こう！",
+                  point: 1,
+                  reaction: "無理してない！<br>でもココアが食べたいなら…",
+                },
+              ],
+            },
+            {
+              id: "rize_2",
+              place: "魔法修練場",
+              question: "火炎玉は炎魔法の基本だ<br>鍋の下に向かって撃って<br>火を起こしてみろ",
+              choices: [
+                {
+                  answer: "A:サー！（腰が反り返るほどの敬礼）",
+                  point: 3,
+                  reaction: "いい返事だ！<br>ははっ 面白いやつだな！",
+                },
+                {
+                  answer: "B:カッコよく放つよ！",
+                  point: 1,
+                  reaction: "うん いい感じだ！",
+                },
+                {
+                  answer: "C:敢えて氷魔法を撃つよ！",
+                  point: 0,
+                  reaction: "なにやってるんだ！",
+                },
+              ],
+            },
+            {
+              id: "rize_3",
+              place: "夜の大通り",
+              question: "母さんのような<br>学園最強の魔法使いになりたいんだ",
+              choices: [
+                {
+                  answer: "A:ふっ 強いだけが最強とは限らないよ",
+                  point: 0,
+                  reaction: "ココアに言われてもな…",
+                },
+                {
+                  answer: "B:リゼちゃんならなれるよ！",
+                  point: 1,
+                  reaction: "ありがとな<br>頑張るよ",
+                },
+                {
+                  answer: "C:その夢、相乗りさせてもらうよ！",
+                  point: 3,
+                  reaction: "ああ！<br>私に振り落とされるなよ！",
+                },
+              ],
+            },
+          ],
+          chiya: [
+            {
+              id: "chiya_1",
+              place: "ウォーターオブナイト",
+              question: "この子が気になる？<br>使い魔のあんこよ",
+              choices: [
+                {
+                  answer: "A:すごい！何ができるの？",
+                  point: 3,
+                  reaction: "いろんな芸を 仕込んであるの<br>ココアちゃんにも 見せてあげる",
+                },
+                {
+                  answer: "B:私も使い魔欲しい！",
+                  point: 0,
+                  reaction: "うーん<br>まずは召喚魔法のお勉強しないとね",
+                },
+                {
+                  answer: "C:よろしくね！あんこ！",
+                  point: 1,
+                  reaction: "ふふ<br>あんこもココアちゃんを<br>気に入ったみたい",
+                },
+              ],
+            },
+            {
+              id: "chiya_2",
+              place: "甘味パブAMAUSA",
+              question: "魔力を込めて…<br>和菓子を錬成して…<br>仕上げは…",
+              choices: [
+                {
+                  answer: "A:派手な名前付けだね！",
+                  point: 1,
+                  reaction: "重要よねー♪",
+                },
+                {
+                  answer: "B:いただきまーす",
+                  point: 0,
+                  reaction: "あっつまみ食い！<br>めっ！<br>ココアちゃん！",
+                },
+                {
+                  answer: "C:もっと弾けよう",
+                  point: 3,
+                  reaction: "口に入れた瞬間<br>弾ける和菓子…<br>斬新なアイディア！",
+                },
+              ],
+            },
+            {
+              id: "chiya_3",
+              place: "路地裏の階段",
+              question: " 私の家は甘味パブなの<br>お店を継いで大きくして<br>世界展開が私の夢よ",
+              choices: [
+                {
+                  answer: "A:今度お邪魔してもいい？",
+                  point: 1,
+                  reaction: "もちろん大歓迎よ！",
+                },
+                {
+                  answer: "B:試食係でよければその夢手伝うよ！",
+                  point: 3,
+                  reaction: "ふふふ<br>面白いココアちゃん♪",
+                },
+                {
+                  answer: "C:芸人目指してるかと思ってたよ",
+                  point: 1,
+                  reaction: "うーん<br>それはそれで<br>面白そうなんだけど…",
+                },
+              ],
+            },
+          ],
+          syaro: [
+            {
+              id: "syaro_1",
+              place: "市立図書館",
+              question: "図書館では静かに！<br>みんな勉強中よ",
+              choices: [
+                {
+                  answer: "A:まじめに勉強しよう",
+                  point: 1,
+                  reaction: "ココアが真面目に勉強…<br>天変地異が起きるんじゃ…",
+                },
+                {
+                  answer: "B:シャロちゃんと一緒だと捗るなー",
+                  point: 3,
+                  reaction: "なによそれ<br>もう しょうがないわね…",
+                },
+                {
+                  answer: "C:面白い絵を描いて見せよう",
+                  point: 0,
+                  reaction: "ぶふっ！<br>ってココアー！",
+                },
+              ],
+            },
+            {
+              id: "syaro_2",
+              place: "魔法修練場",
+              question: "魔力を無駄に込めすぎ<br>必要最低限の魔力は<br>優雅かつ節約にもなるのよ",
+              choices: [
+                {
+                  answer: "A:派手な方がカッコいいよ",
+                  point: 0,
+                  reaction: "ふん！ 分かり合えそうにないわね！",
+                },
+                {
+                  answer: "B:コツを教えて！",
+                  point: 3,
+                  reaction: "まずは 立ち方からね<br>顎を引いて 背筋を伸ばして！",
+                },
+                {
+                  answer: "C:さすがシャロちゃん！",
+                  point: 0,
+                  reaction: "ほ 褒めたって<br>なにも出ないわよ！",
+                },
+              ],
+            },
+            {
+              id: "syaro_3",
+              place: "英雄通り",
+              question: "薬草学を極めて<br>至高のハーブティーで<br>みんなを癒せればなって…",
+              choices: [
+                {
+                  answer: "A:勉強の成果見てあげる！",
+                  point: 1,
+                  reaction: "ココアがハーブティー<br>飲みたいだけでしょ",
+                },
+                {
+                  answer: "B:紅茶に合うスコーン焼いてきたよ",
+                  point: 3,
+                  reaction: "美味しそう…<br>こほん<br>部屋に戻って お茶にしましょう",
+                },
+                {
+                  answer: "C:この薬草使える？",
+                  point: 0,
+                  reaction: "それただの雑草！",
+                },
+              ],
+            },
+          ],
+        },
+      };
+    },
+    methods: {
+      resetDateSession() {
+        this.dateTurn = 0;
+        this.selectedCharacterId = null;
+        this.activeDateQuestion = null;
+        this.usedDateQuestionIds = [];
+        this.dateAnswerHistory = [];
+        this.hasShownQuizGuide = false;
+        this.testSceneIndex = 0;
+      },
+      resetScoreState() {
+        this.resetDateSession();
+        this.clearedCharacterIds = [];
+      },
+      handleNextPage(pageType, options = {}) {
+        if (typeof options.testSceneIndex === "number") {
+          this.testSceneIndex = options.testSceneIndex;
+        }
+        if (this.currentPage === "SearchPage" && pageType === "DatePage" && options.incrementDateTurn) {
+          this.usedDateQuestionIds = [...new Set([...this.usedDateQuestionIds, "cocoa"])];
+        }
+        if (pageType === 'TitlePage') {
+          this.resetScoreState();
+        }
+        if (pageType === 'DatePage' && !options.preserveDateSession) {
+          this.resetDateSession();
+        }
+        if (pageType === 'DatePage' && options.incrementDateTurn) {
+          this.dateTurn = Math.min(this.dateTurn + 1, this.dateTurnLimit);
+          if (this.dateTurn >= this.dateTurnLimit) {
+            pageType = 'TestPage';
+          }
+        }
+        this.currentPage = pageType || 'TitlePage';
+        this.applyPageAudioState(this.currentPage);
+      },
+      setCurrentPage(pageType) {
+        this.currentPage = pageType || 'TitlePage';
+        this.applyPageAudioState(this.currentPage);
+      },
+      applyPageAudioState(pageType) {
+        const bgmType = this.resolveBgmType(pageType);
+        const newBgm = this.resolveBgmUrl(pageType);
+
+        if (this.currentBgm !== newBgm) {
+          this.playBgm(newBgm);
+        }
+
+        this.changeBodyClass(bgmType);
+      },
+      resolveBgmType(pageType) {
+        switch(pageType){
+          //case 'TestPage':
+          case 'TestQuizPage':
+          case 'ChechQuizPage':
+          case 'TestQuizAllPage':
+          case 'ChechQuizAllPage':
+          case 'ExtraPage':
+          case 'digiconPage':
+            return 'm2';
+          case 'TestQuizAfterPage':
+          case 'TestQuizAllAfterPage':
+            return 'm3';
+          default:
+            return 'm1';
+        }
+      },
+      resolveBgmUrl(pageType) {
+        const bgmMap = {
+          m1: 'core_sys/images/main/audio/m1.mp3',
+          m2: 'core_sys/images/main/audio/m2.mp3',
+          m3: 'core_sys/images/main/audio/m3.mp3',
+          testAfter: {
+            chino: 'core_sys/images/main/audio/chino.mp3',
+            rize: 'core_sys/images/main/audio/rize.mp3',
+            chiya: 'core_sys/images/main/audio/chiya.mp3',
+            syaro: 'core_sys/images/main/audio/syaro.mp3',
+          },
+        };
+
+        if (pageType === 'TestQuizAfterPage') {
+          return bgmMap.testAfter[this.selectedCharacterId] || bgmMap.m3;
+        }
+
+        return bgmMap[this.resolveBgmType(pageType)] || bgmMap.m1;
+      },
+      playBgm(bgmUrl) {
+        // 既存のBGMを停止
+        if (this.audioInstance) {
+          this.audioInstance.pause();
+          this.audioInstance = null;
+        }
+
+        // 新しいBGMをセット
+        this.audioInstance = new Audio(bgmUrl);
+        this.audioInstance.loop = true; // ループ再生
+        this.audioInstance.volume = 0.3; 
+        this.audioInstance.play();
+        
+        this.currentBgm = bgmUrl;
+      },
+      changeBodyClass(musicKey) {
+        if(musicKey === 'm3'){
+          document.body.classList.add('clearPage');
+        }else{
+          document.body.classList.remove('clearPage');
+        }
+      },
+      getEffectiveClearedCharacterIds() {
+        const cookieClearIds = window.UsaCookieHelper.getArrayCookie(this.$cookies, "search_clears");
+
+        return [...new Set([...(this.clearedCharacterIds || []), ...cookieClearIds])];
+      },
+      getCharacterTotalPoint(characterId) {
+        return (this.dateAnswerHistory || [])
+          .filter((answer) => answer.characterId === characterId)
+          .reduce((total, answer) => total + (answer.point || 0), 0);
+      },
+      isAllRouteUnlocked() {
+        const clearTargetCharacterIds = ["chino", "rize", "chiya", "syaro"];
+        const pointTargetCharacterIds = ["chino", "rize", "chiya", "syaro"];
+        const clearIds = this.getEffectiveClearedCharacterIds();
+
+        if (!clearTargetCharacterIds.length) {
+          return false;
+        }
+
+        const allCharactersCleared = clearTargetCharacterIds.every((characterId) => clearIds.includes(characterId));
+        const allCharactersHaveBonus = pointTargetCharacterIds.every((characterId) => this.getCharacterTotalPoint(characterId) >= 3);
+
+        return allCharactersCleared && allCharactersHaveBonus;
+      },
+      getDateCharacter(characterId) {
+        if (characterId === "all") {
+          return {
+            id: "all",
+            name: "ALL",
+            image: ["core_sys/images/main/chara/cocoa.png", true],
+            date: ["core_sys/images/main/chara/all.png", true],
+          };
+        }
+
+        return this.dateCharacters.find((character) => character.id === characterId) || null;
+      },
+      getRemainingDateQuestions(characterId) {
+        const questions = this.dateQuestionPools[characterId] || [];
+
+        return questions.filter((question) => !this.usedDateQuestionIds.includes(question.id));
+      },
+      handleDateCharacterSelect(characterId) {
+        if (characterId === "all") {
+          if (this.currentPage !== "TestPage" || !this.isAllRouteUnlocked()) {
+            return;
+          }
+
+          this.selectedCharacterId = "all";
+          this.activeDateQuestion = null;
+          this.testSceneIndex = 0;
+          this.setCurrentPage("TestQuizAllPage");
+          return;
+        }
+
+        if (characterId === "special") {
+          const clearIds = this.getEffectiveClearedCharacterIds();
+
+          if (this.currentPage !== "ExtraPage" || !clearIds.includes("special")) {
+            return;
+          }
+
+          this.selectedCharacterId = "all";
+          this.activeDateQuestion = null;
+          this.testSceneIndex = 0;
+          this.setCurrentPage("digiconPage");
+          return;
+        }
+
+        if (characterId === "cocoa") {
+          if (this.currentPage === "ExtraPage") {
+            this.selectedCharacterId = "cocoa";
+            this.activeDateQuestion = null;
+            this.setCurrentPage("digiconPage");
+            return;
+          }
+
+          this.selectedCharacterId = null;
+          this.activeDateQuestion = null;
+          this.setCurrentPage("SearchPage");
+          return;
+        }
+
+        if (this.currentPage === "ExtraPage") {
+          this.selectedCharacterId = characterId;
+          this.activeDateQuestion = null;
+          this.setCurrentPage("digiconPage");
+          return;
+        }
+
+        if (this.currentPage === "TestPage") {
+          this.selectedCharacterId = characterId;
+          this.activeDateQuestion = null;
+          this.testSceneIndex = 0;
+          this.setCurrentPage("TestQuizPage");
+          return;
+        }
+
+        const availableQuestions = this.getRemainingDateQuestions(characterId);
+
+        if (!availableQuestions.length) {
+          return;
+        }
+
+        const randomIndex = Math.floor(Math.random() * availableQuestions.length);
+        this.selectedCharacterId = characterId;
+        this.activeDateQuestion = availableQuestions[randomIndex];
+        this.setCurrentPage("QuizPage");
+      },
+      resolveDateResult(answerHistory = this.dateAnswerHistory) {
+        if (!answerHistory.length) {
+          return this.resultData?.[0]?.id || 1;
+        }
+
+        const characterCounts = {};
+        answerHistory.forEach((answer, index) => {
+          if (!characterCounts[answer.characterId]) {
+            characterCounts[answer.characterId] = {
+              count: 0,
+              lastIndex: index,
+            };
+          }
+
+          characterCounts[answer.characterId].count += 1;
+          characterCounts[answer.characterId].lastIndex = index;
+        });
+
+        const selectedCharacterEntry = Object.entries(characterCounts)
+          .sort((a, b) => {
+            if (b[1].count !== a[1].count) {
+              return b[1].count - a[1].count;
+            }
+
+            return b[1].lastIndex - a[1].lastIndex;
+          })[0];
+
+        if (!selectedCharacterEntry) {
+          return this.resultData?.[0]?.id || 1;
+        }
+
+        const selectedCharacterId = selectedCharacterEntry[0];
+        const targetCharacter = this.getDateCharacter(selectedCharacterId);
+        const characterAnswers = answerHistory.filter((answer) => answer.characterId === selectedCharacterId);
+        const secondChoiceCount = characterAnswers.filter((answer) => answer.choiceIndex === 1).length;
+        const latestCharacterAnswer = characterAnswers[characterAnswers.length - 1];
+        const resultChoiceIndex = secondChoiceCount === characterAnswers.length / 2
+          ? latestCharacterAnswer.choiceIndex
+          : (secondChoiceCount > characterAnswers.length / 2 ? 1 : 0);
+
+        return targetCharacter?.results?.[resultChoiceIndex] || this.resultData?.[0]?.id || 1;
+      },
+      handleDateAnswer(choiceIndex) {
+        if (!this.activeDateQuestion || !this.selectedCharacterId) {
+          return;
+        }
+
+        const selectedChoice = this.activeDateQuestion.choices?.[choiceIndex];
+        const point = typeof selectedChoice === "object" ? (selectedChoice.point || 0) : 0;
+        const nextDateAnswerHistory = [
+          ...this.dateAnswerHistory,
+          {
+            characterId: this.selectedCharacterId,
+            questionId: this.activeDateQuestion.id,
+            choiceIndex,
+            point,
+          },
+        ];
+
+        this.usedDateQuestionIds = [...this.usedDateQuestionIds, this.activeDateQuestion.id];
+        this.dateAnswerHistory = nextDateAnswerHistory;
+        this.dateTurn += 1;
+
+        if (this.dateTurn >= this.dateTurnLimit) {
+          const resultId = this.resolveDateResult(nextDateAnswerHistory);
+          this.resultIndex = resultId;
+          this.selectedCharacterId = null;
+          this.activeDateQuestion = null;
+          this.setCurrentPage("TestPage");
+          return;
+        }
+
+        this.selectedCharacterId = null;
+        this.activeDateQuestion = null;
+        this.setCurrentPage("DatePage");
+      },
+      handleSearchPoint(characterId, point) {
+        if (!characterId) {
+          return;
+        }
+
+        this.dateAnswerHistory = [
+          ...this.dateAnswerHistory,
+          {
+            characterId,
+            questionId: `search_${characterId}_${this.dateAnswerHistory.length}`,
+            choiceIndex: null,
+            point: Number(point) || 0,
+            source: "search",
+          },
+        ];
+      },
+      handleSearchClear(characterId) {
+        if (!characterId || this.clearedCharacterIds.includes(characterId)) {
+          return;
+        }
+
+        this.clearedCharacterIds = [...this.clearedCharacterIds, characterId];
+      },
+      handleQuizGuideShown() {
+        this.hasShownQuizGuide = true;
+      },
+      onBeforeEnter(el){
+        window.scroll(0, 0)
+      },
+      preloadNextComponent(el) {
+        this.isLoading = true;
+        this.nextImagesLoaded = false;
+
+        let imageList = false;
+        if (el.__vueParentComponent?.type === TitlePage) {
+          imageList = TitleImgs;
+        }
+        if(imageList){
+          this.preloadImages(Object.values(imageList))
+            .then(() => {
+              this.nextImagesLoaded = true;
+              this.checkLoadingStatus();
+            });
+        }else{
+          this.nextImagesLoaded = true;
+          this.checkLoadingStatus();
+        }
+      },
+      preloadImages(imageArray) {
+        return Promise.all(
+          imageArray.map(image => 
+            new Promise(resolve => {
+              const img = new Image();
+              img.src = this.imageSrc(image);
+              img.onload = () => resolve();
+              img.onerror = () => resolve();
+            })
+          )
+        );
+      },
+      checkLoadingStatus() {
+        if (this.nextImagesLoaded) {
+          this.isLoading = false;
+        }
+      },
+    },
+    computed: {
+      selectedCharacter() {
+        return this.getDateCharacter(this.selectedCharacterId);
+      },
+      currentPageProps() {
+        return {
+          inheritAttrs: false,
+          resultData: this.resultData,
+          resultIndex: this.resultIndex,
+          dateCharacters: this.dateCharacters,
+          dateTurn: this.dateTurn,
+          dateTurnLimit: this.dateTurnLimit,
+          isTestDay: this.currentPage === "TestPage",
+          selectedCharacter: this.selectedCharacter,
+          activeDateQuestion: this.activeDateQuestion,
+          usedDateQuestionIds: this.usedDateQuestionIds,
+          dateAnswerHistory: this.dateAnswerHistory,
+          hasShownQuizGuide: this.hasShownQuizGuide,
+          testSceneIndex: this.testSceneIndex,
+          clearedCharacterIds: this.clearedCharacterIds,
+          dateQuestionPools: this.dateQuestionPools,
+        };
+      },
+    },
+    created() {
+      this.clearedCharacterIds = window.UsaCookieHelper.getArrayCookie(this.$cookies, "search_clears");
+    },
+    components: { 
+      FirstPage,
+      TitlePage,
+      Opening1Page,
+      Opening2Page,
+      DatePage,
+      TestPage: DatePage,
+      QuizPage,
+      TestQuizPage,
+      TestQuizAfterPage,
+      ChechQuizPage,
+      TestQuizAllPage,
+      TestQuizAllAfterPage,
+      ChechQuizAllPage,
+      SearchPage,
+      ExtraPage,
+      digiconPage,
+    },
+  });
+
+  app.mixin({
+    data() {
+      return {
+        supportsWebp: window.UsaImageHelper.supportsWebp,
+      };
+    },
+    mounted() {
+      this.$nextTick(() => {
+        window.UsaScrollHelper.observeTargets(document);
+      });
+    },
+    updated() {
+      this.$nextTick(() => {
+        window.UsaScrollHelper.observeTargets(document);
+      });
+    },
+    methods: {
+      imageSrc(image) {
+        return window.UsaImageHelper.resolveImageSrc(image, this.supportsWebp);
+      },
+    },
+  });
+
+  window.UsaImageHelper.detectWebp().finally(() => {
+    app.use($cookies).mount("#ap2026");
+  });
+</script>
+</div>
+</div>
+</div>
+</div>
+<!-- ＜main＞end -->
+
+</div>
+</div>
+<!-- ＜contents_main＞end -->
+
+</div>
+</div>
+<!-- ＜contents＞end -->
+
+<!-- ＜ext_area_02＞start -->
+<!-- ＜ext_area_02＞end -->
+
+<!-- ＜footer＞start -->
+<!-- ＜footer＞end -->
+
+</div>
+</div>
+<!-- ＜container＞end -->
+
+</div>
+</div>
+<!-- ＜wrapper＞01end -->
+
+</body>
+</html>
+<!-- InstanceEnd -->
